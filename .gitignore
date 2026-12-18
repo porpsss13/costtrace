@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Frontend
+node_modules/
+.env.local
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+profiles.yml
+
+# Local datasets
+data/raw/
+data/processed/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
